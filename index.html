@@ -4,12 +4,13 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <meta name="description" content="Portfolio of Tse Samdandeleg, a software engineer from Mongolia." />
+    <title>Tse Samdandeleg | Software Engineer</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
   <body>
-    <nav id="desktop-nav">
+    <nav id="desktop-nav" aria-label="Primary navigation">
       <div class="logo">Tse Samdan</div>
       <div>
         <ul class="nav-links">
@@ -20,33 +21,33 @@
         </ul>
       </div>
     </nav>
-    <nav id="hamburger-nav">
+    <nav id="hamburger-nav" aria-label="Primary navigation">
       <div class="logo">Tse Samdan</div>
       <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
+        <button class="hamburger-icon" type="button" aria-label="Open navigation menu" aria-expanded="false" onclick="toggleMenu()">
           <span></span>
           <span></span>
           <span></span>
-        </div>
-        <div class="menu-links">
+        </button>
+        <ul class="menu-links">
           <li><a href="#about" onclick="toggleMenu()">About</a></li>
           <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
           <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
           <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
+        </ul>
       </div>
     </nav>
     <section id="profile">
       <div class="section__pic-container">
-        <img src="./assets/profile-pic.jpg" alt="Sam profile picture" class="profile-pic" loading="lazy"/>
+        <img src="./assets/profile-pic.jpg" alt="Tse Samdandeleg profile picture" class="profile-pic" />
       </div>
       <div class="section__text">
         <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Tse Samdan</h1>
+        <h1 class="title">Tse Samdandeleg</h1>
         <p class="section__text__p2">Software Engineer</p>
         <div class="btn-container">
-          <a class="btn btn-color-2" href="./assets/resume-example.pdf" download>Download CV</a>
-          <a class="btn btn-color-1" href="https://Instagram.com/samdandlg" target="_blank" rel="noopener">Social</a>
+          <a class="btn btn-color-2" href="./assets/CV.pdf" download>Download CV</a>
+          <a class="btn btn-color-1" href="https://Instagram.com/samdandlg" target="_blank" rel="noopener">Instagram</a>
         </div>
         <div id="socials-container">
           <a href="https://linkedin.com/in/samdandlg" target="_blank" rel="noopener">
@@ -68,21 +69,21 @@
         <div class="about-details-container">
           <div class="about-containers">
             <div class="details-container">
-              <img src="./assets/experience.png" alt="Experience icon" class="icon" loading="lazy" />
+              <img src="./assets/experience.png" alt="" class="icon" loading="lazy" />
               <h3>Experience</h3>
-              <p>Comming soon...</p>
+              <p>Coming soon...</p>
             </div>
             <div class="details-container">
-              <img src="./assets/education.png" alt="Education icon" class="icon" loading="lazy" />
+              <img src="./assets/education.png" alt="" class="icon" loading="lazy" />
               <h3>Education</h3>
-              <p>Bachelors Degree</p>
+              <p>Bachelor's degree</p>
             </div>
           </div>
           <div class="text-container">
             <p>
-              I'm from Mongolia and I was born and raised in Ulaanbaatar city. I graduated from a Japanese university as an Software Engineer in 2026. 
-              Working with computer was always been part of my life and thats why I decided to become a Software Engineer. 
-              I studied Python as my first programming language and then I also took web Development class to learn how to make my own website. Currently I can write code in Python, HTML, CSS, JavaScript and a little bit of C#.
+              I'm from Mongolia and I was born and raised in Ulaanbaatar city. I graduated from a Japanese university as a Software Engineer in 2026. 
+              Working with computer has always been part of my life and that's why I decided to become a Software Engineer. 
+              I studied Python as my first programming language and then I also took web development class to learn how to make my own website. Currently I can write code in Python, HTML, CSS, JavaScript and a little bit of C#.
               I have lots of other hobbies such as playing video games, traveling, bartending etc. 
               I can also speak 4 different languages : Mongolian, English, Japanese, Chinese (Studying Korean ATM). 
 
@@ -91,7 +92,7 @@
         </div>
       </div>
           <a href="#experience">
-            <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" />
+            <img src="./assets/arrow.png" alt="Scroll to experience" class="icon arrow" />
           </a>
     </section>
     <section id="experience">
@@ -103,43 +104,57 @@
             <h2 class="experience-sub-title">Frontend Development</h2>
             <div class="article-container">
               <article>
-                  <img src="./assets/checkmark.png" alt="Experience icon" class="icon" loading="lazy" />
+                  <img src="./assets/checkmark.png" alt="" class="icon" loading="lazy" />
                 <div>
                   <h3>HTML</h3>
                   <p>Intermediate</p>
                 </div>
               </article>
               <article>
-                  <img src="./assets/checkmark.png" alt="Experience icon" class="icon" loading="lazy" />
+                  <img src="./assets/checkmark.png" alt="" class="icon" loading="lazy" />
                 <div>
                   <h3>CSS</h3>
                   <p>Intermediate</p>
                 </div>
               </article>
               <article>
-                  <img src="./assets/checkmark.png" alt="Experience icon" class="icon" loading="lazy" />
+                  <img src="./assets/checkmark.png" alt="" class="icon" loading="lazy" />
                 <div>
                   <h3>JavaScript</h3>
                   <p>Basic</p>
                 </div>
               </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Frontend Development</h2>
-            <div class="article-container">
               <article>
-                  <img src="./assets/checkmark.png" alt="Experience icon" class="icon" loading="lazy" />
-                <div>
-                  <h3>Java</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                  <img src="./assets/checkmark.png" alt="Experience icon" class="icon" loading="lazy" />
+                  <img src="./assets/checkmark.png" alt="" class="icon" loading="lazy" />
                 <div>
                   <h3>Python</h3>
                   <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                  <img src="./assets/checkmark.png" alt="" class="icon" loading="lazy" />
+                <div>
+                  <h3>Flutter</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="details-container">
+            <h2 class="experience-sub-title">Hobbies</h2>
+            <div class="article-container">
+              <article>
+                  <img src="./assets/checkmark.png" alt="" class="icon" loading="lazy" />
+                <div>
+                  <h3>Bartender</h3>
+                  <p>2 years</p>
+                </div>
+              </article>
+              <article>
+                  <img src="./assets/checkmark.png" alt="" class="icon" loading="lazy" />
+                <div>
+                  <h3>Customer service</h3>
+                  <p>5 years</p>
                 </div>
               </article>
             </div>
@@ -147,7 +162,7 @@
         </div>
       </div>
           <a href="#projects">
-            <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" />
+            <img src="./assets/arrow.png" alt="Scroll to projects" class="icon arrow" />
           </a>
     </section>
     <section id="projects">
@@ -157,38 +172,32 @@
         <div class="about-containers">
           <div class="details-container color-container">
             <div class="article-container">
-              <img src="./assets/project-1.png" alt="Project 1" class="project-img" loading="lazy" />
+              <img src="./assets/sekystore.png" alt="Project 1" class="project-img" loading="lazy" />
             </div>
-            <h2 class="experience-sub-title project-title">Project One</h2>
+            <h2 class="experience-sub-title project-title">Seky Store</h2>
             <div class="btn-container">
-              <a class="btn btn-color-2 project-btn" href="https://github.com/" target="_blank" rel="noopener">Github</a>
-              <a class="btn btn-color-2 project-btn" href="https://github.com/" target="_blank" rel="noopener">Live Demo</a>
+              <a class="btn btn-color-2 project-btn" href="https://github.com/Samdandlg/Seky_store" target="_blank" rel="noopener">Github</a>
+              <a class="btn btn-color-2 project-btn" href="https://seky-store.onrender.com/" target="_blank" rel="noopener">Live Demo</a>
             </div>
           </div>
+        </div>
+      </div>
+      <div class="experience-details-container">
+        <div class="about-containers">
           <div class="details-container color-container">
             <div class="article-container">
-              <img src="./assets/project-2.png" alt="Project 2" class="project-img" loading="lazy" />
+              <img src="./assets/flipcard.png" alt="Project 2" class="project-img" loading="lazy" />
             </div>
-            <h2 class="experience-sub-title project-title">Project Two</h2>
+            <h2 class="experience-sub-title project-title">Flip Card Game</h2>
             <div class="btn-container">
-              <a class="btn btn-color-2 project-btn" href="https://github.com/" target="_blank" rel="noopener">Github</a>
-              <a class="btn btn-color-2 project-btn" href="https://github.com/" target="_blank" rel="noopener">Live Demo</a>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img src="./assets/project-3.png" alt="Project 3" class="project-img" loading="lazy" />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Three</h2>
-            <div class="btn-container">
-              <a class="btn btn-color-2 project-btn" href="https://github.com/" target="_blank" rel="noopener">Github</a>
-              <a class="btn btn-color-2 project-btn" href="https://github.com/" target="_blank" rel="noopener">Live Demo</a>
+              <a class="btn btn-color-2 project-btn" href="https://github.com/Samdandlg/FlipCardGame" target="_blank" rel="noopener">Github</a>
+              <a class="btn btn-color-2 project-btn" href="https://flipcardscuffed.netlify.app/" target="_blank" rel="noopener">Live Demo</a>
             </div>
           </div>
         </div>
       </div>
       <a href="#contact">
-        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" />
+        <img src="./assets/arrow.png" alt="Scroll to contact" class="icon arrow" />
       </a>
     </section>
     <section id="contact">
@@ -210,7 +219,7 @@
       </div>
     </section>
     <footer>
-      <nav>
+      <nav aria-label="Footer navigation">
         <div class="nav-links-container">
           <ul class="nav-links">
             <li><a href="#about">About</a></li>
@@ -220,6 +229,7 @@
           </ul>
         </div>
       </nav>
+      <p class="footer-note">© 2026 Tse Samdandeleg</p>
     </footer>
     <script src="script.js"></script>
   </body>
