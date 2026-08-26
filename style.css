@@ -364,10 +364,15 @@ article .icon {
   position: relative;
 }
 
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
 #projects .experience-details-container {
-  display: inline-block;
-  vertical-align: top;
-  width: calc(50% - 0.75rem);
+  min-width: 0;
 }
 
 .color-container {
@@ -390,6 +395,50 @@ article .icon {
 .project-btn {
   color: black;
   border-color: rgb(163, 163, 163);
+}
+
+.project-description {
+  max-width: 28rem;
+  margin: 0 auto 1rem;
+  line-height: 1.6;
+}
+
+.project-private {
+  display: inline-block;
+  cursor: default;
+  color: rgb(85, 85, 85);
+}
+
+/* CERTIFICATES */
+
+#certificates {
+  position: relative;
+}
+
+.section-heading {
+  margin-top: 0.35rem;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.certificate-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  margin: 1.5rem auto 0;
+}
+
+.certificate-item {
+  padding: 0.75rem 1.25rem;
+  border: rgb(163, 163, 163) 0.1rem solid;
+  border-radius: 1rem;
+  color: rgb(85, 85, 85);
+}
+
+.certificate-item strong {
+  color: black;
+  margin-right: 0.4rem;
 }
 
 /* CONTACT */

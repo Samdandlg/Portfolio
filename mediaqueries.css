@@ -10,8 +10,8 @@
     #projects {
       height: fit-content;
     }
-    #projects .experience-details-container {
-      width: 100%;
+    .projects-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
   
@@ -70,6 +70,11 @@
     .contact-info-upper-container,
     .btn-container {
       flex-wrap: wrap;
+    }
+    .certificate-list {
+      flex-direction: column;
+      align-items: stretch;
+      text-align: center;
     }
     .contact-info-container {
       margin: 0;
