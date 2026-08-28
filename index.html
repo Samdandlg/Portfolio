@@ -14,13 +14,21 @@
       <div class="logo">Tse Samdan</div>
       <div>
         <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#certificates">Certificates</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#certificates" data-i18n="nav.certificates">Certificates</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </div>
+      <label class="language-switch" for="language-select-desktop">
+        <span class="visually-hidden" data-i18n="language.label">Language</span>
+        <select id="language-select-desktop" class="language-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="ja">日本語</option>
+          <option value="mn">Монгол</option>
+        </select>
+      </label>
     </nav>
     <nav id="hamburger-nav" aria-label="Primary navigation">
       <div class="logo">Tse Samdan</div>
@@ -31,24 +39,32 @@
           <span></span>
         </button>
         <ul class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#certificates" onclick="toggleMenu()">Certificates</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+          <li><a href="#about" onclick="toggleMenu()" data-i18n="nav.about">About</a></li>
+          <li><a href="#experience" onclick="toggleMenu()" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#projects" onclick="toggleMenu()" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#certificates" onclick="toggleMenu()" data-i18n="nav.certificates">Certificates</a></li>
+          <li><a href="#contact" onclick="toggleMenu()" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </div>
+      <label class="language-switch" for="language-select-mobile">
+        <span class="visually-hidden" data-i18n="language.label">Language</span>
+        <select id="language-select-mobile" class="language-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="ja">日本語</option>
+          <option value="mn">Монгол</option>
+        </select>
+      </label>
     </nav>
     <section id="profile">
       <div class="section__pic-container">
         <img src="./assets/profile-pic.jpg" alt="Tse Samdandeleg profile picture" class="profile-pic" />
       </div>
       <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
+        <p class="section__text__p1" data-i18n="profile.hello">Hello, I'm</p>
         <h1 class="title">Tse Samdandeleg</h1>
-        <p class="section__text__p2">Software Engineer</p>
+        <p class="section__text__p2" data-i18n="profile.role">Software Engineer</p>
         <div class="btn-container">
-          <a class="btn btn-color-2" href="./assets/CV.pdf" download>Download CV</a>
+          <a class="btn btn-color-2" href="./assets/CV.pdf" download data-i18n="profile.cv">Download CV</a>
           <a class="btn btn-color-1" href="https://Instagram.com/samdandlg" target="_blank" rel="noopener">Instagram</a>
         </div>
         <div id="socials-container">
@@ -62,8 +78,8 @@
       </div>
     </section>
     <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
+      <p class="section__text__p1" data-i18n="about.kicker">Get To Know More</p>
+      <h1 class="title" data-i18n="about.title">About Me</h1>
       <div class="section-container">
         <div class="section__pic-container">
           <img src="./assets/about-pic.jpg" alt="Profile picture" class="about-pic" loading="lazy" />
@@ -72,17 +88,17 @@
           <div class="about-containers">
             <div class="details-container">
               <img src="./assets/experience.png" alt="" class="icon" loading="lazy" />
-              <h3>Experience</h3>
-              <p>Coming soon...</p>
+              <h3 data-i18n="about.experience">Experience</h3>
+              <p data-i18n="about.comingSoon">Coming soon...</p>
             </div>
             <div class="details-container">
               <img src="./assets/education.png" alt="" class="icon" loading="lazy" />
-              <h3>Education</h3>
-              <p>Bachelor's degree</p>
+              <h3 data-i18n="about.education">Education</h3>
+              <p data-i18n="about.degree">Bachelor's degree</p>
             </div>
           </div>
           <div class="text-container">
-            <p>
+            <p data-i18n="about.description">
               I'm from Mongolia and I was born and raised in Ulaanbaatar city. I graduated from a Japanese university as a Software Engineer in 2026. 
               Working with computer has always been part of my life and that's why I decided to become a Software Engineer. 
               I studied Python as my first programming language and then I also took web development class to learn how to make my own website. Currently I can write code in Python, HTML, CSS, JavaScript and a little bit of C#.
@@ -98,12 +114,12 @@
           </a>
     </section>
     <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
+      <p class="section__text__p1" data-i18n="experience.kicker">Explore My</p>
+      <h1 class="title" data-i18n="experience.title">Experience</h1>
       <div class="experience-details-container">
         <div class="about-containers">
           <div class="details-container">
-            <h2 class="experience-sub-title">Frontend Development</h2>
+            <h2 class="experience-sub-title" data-i18n="experience.frontend">Frontend Development</h2>
             <div class="article-container">
               <article>
                   <img src="./assets/checkmark.png" alt="" class="icon" loading="lazy" />
@@ -143,20 +159,20 @@
             </div>
           </div>
           <div class="details-container">
-            <h2 class="experience-sub-title">Hobbies</h2>
+            <h2 class="experience-sub-title" data-i18n="experience.hobbies">Hobbies</h2>
             <div class="article-container">
               <article>
                   <img src="./assets/checkmark.png" alt="" class="icon" loading="lazy" />
                 <div>
-                  <h3>Bartender</h3>
+                  <h3 data-i18n="hobbies.bartender">Bartender</h3>
                   <p>2 years</p>
                 </div>
               </article>
               <article>
                   <img src="./assets/checkmark.png" alt="" class="icon" loading="lazy" />
                 <div>
-                  <h3>Customer service</h3>
-                  <p>5 years</p>
+                  <h3 data-i18n="hobbies.customerService">Customer service</h3>
+                  <p data-i18n="hobbies.customerServiceYears">5 years</p>
                 </div>
               </article>
             </div>
@@ -168,8 +184,8 @@
           </a>
     </section>
     <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
+      <p class="section__text__p1" data-i18n="projects.kicker">Browse My Recent</p>
+      <h1 class="title" data-i18n="projects.title">Projects</h1>
       <div class="projects-grid">
         <div class="experience-details-container">
         <div class="about-containers">
@@ -179,8 +195,8 @@
             </div>
             <h2 class="experience-sub-title project-title">Seky Store</h2>
             <div class="btn-container">
-              <a class="btn btn-color-2 project-btn" href="https://github.com/Samdandlg/Seky_store" target="_blank" rel="noopener">Github</a>
-              <a class="btn btn-color-2 project-btn" href="https://seky-store.onrender.com/" target="_blank" rel="noopener">Live Demo</a>
+              <a class="btn btn-color-2 project-btn" href="https://github.com/Samdandlg/Seky_store" target="_blank" rel="noopener" data-i18n="projects.github">Github</a>
+              <a class="btn btn-color-2 project-btn" href="https://seky-store.onrender.com/" target="_blank" rel="noopener" data-i18n="projects.liveDemo">Live Demo</a>
             </div>
           </div>
         </div>
@@ -193,8 +209,8 @@
             </div>
             <h2 class="experience-sub-title project-title">Flip Card Game</h2>
             <div class="btn-container">
-              <a class="btn btn-color-2 project-btn" href="https://github.com/Samdandlg/FlipCardGame" target="_blank" rel="noopener">Github</a>
-              <a class="btn btn-color-2 project-btn" href="https://flipcardscuffed.netlify.app/" target="_blank" rel="noopener">Live Demo</a>
+              <a class="btn btn-color-2 project-btn" href="https://github.com/Samdandlg/FlipCardGame" target="_blank" rel="noopener" data-i18n="projects.github">Github</a>
+              <a class="btn btn-color-2 project-btn" href="https://flipcardscuffed.netlify.app/" target="_blank" rel="noopener" data-i18n="projects.liveDemo">Live Demo</a>
             </div>
           </div>
         </div>
@@ -206,9 +222,9 @@
               <img src="./assets/Accentfail.png" alt="Accentfail graduation project" class="project-img" loading="lazy" />
             </div>
             <h2 class="experience-sub-title project-title">Accentfail</h2>
-            <p class="project-description">Graduation project. The source code is private because the application uses a protected API.</p>
+            <p class="project-description" data-i18n="projects.privateDescription">Graduation project. The source code is private because the application uses a protected API.</p>
             <div class="btn-container">
-              <span class="btn btn-color-2 project-btn project-private">Private repository</span>
+                <span class="btn btn-color-2 project-btn project-private" data-i18n="projects.privateRepository">Private repository</span>
             </div>
           </div>
         </div>
@@ -219,17 +235,17 @@
       </a>
     </section>
     <section id="certificates">
-      <p class="section__text__p1">Qualifications</p>
-      <h2 class="section-heading">Certificates</h2>
+      <p class="section__text__p1" data-i18n="certificates.kicker">Qualifications</p>
+      <h2 class="section-heading" data-i18n="certificates.title">Certificates</h2>
       <div class="certificate-list">
-        <span class="certificate-item"><strong>JLPT N1</strong> Japanese-Language Proficiency Test</span>
-        <span class="certificate-item"><strong>IELTS 6.5</strong> International English Language Testing System</span>
-        <span class="certificate-item"><strong>HSK 4</strong> Hanyu Shuiping Kaoshi</span>
+        <span class="certificate-item"><strong>JLPT N1</strong> <span data-i18n="certificates.jlpt">Japanese-Language Proficiency Test</span></span>
+        <span class="certificate-item"><strong>IELTS 6.5</strong> <span data-i18n="certificates.ielts">International English Language Testing System</span></span>
+        <span class="certificate-item"><strong>HSK 4</strong> <span data-i18n="certificates.hsk">Hanyu Shuiping Kaoshi</span></span>
       </div>
     </section>
     <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
+      <p class="section__text__p1" data-i18n="contact.kicker">Get in Touch</p>
+      <h1 class="title" data-i18n="contact.title">Contact Me</h1>
       <div class="contact-info-upper-container">
         <div class="contact-info-container">
           <a href="mailto:bill1air23@gmail.com">
@@ -249,11 +265,11 @@
       <nav aria-label="Footer navigation">
         <div class="nav-links-container">
           <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#certificates">Certificates</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#about" data-i18n="nav.about">About</a></li>
+            <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="#certificates" data-i18n="nav.certificates">Certificates</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
           </ul>
         </div>
       </nav>
