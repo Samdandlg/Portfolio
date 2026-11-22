@@ -524,3 +524,54 @@ footer p {
   margin-top: 1rem;
   font-size: 0.85rem;
 }
+/* Refined portfolio foundation */
+:root { --ink:#172b32; --muted:#53666c; --accent:#087f75; --line:#dce7e6; }
+body { background:#fbfdfc; color:var(--ink); }
+p { color:var(--muted); line-height:1.75; }
+a { color:var(--ink); }
+a:hover { color:var(--accent); text-decoration:none; }
+nav { height:100px; max-width:1280px; margin:auto; }
+.nav-links { font-size:1rem; gap:1.8rem; }
+.logo { font-size:1.4rem; font-weight:600; letter-spacing:-.05em; }
+section { margin:0 auto; padding:80px 32px; max-width:1200px; min-height:0; }
+#profile { height:auto; min-height:620px; gap:5rem; align-items:center; padding-top:50px; padding-bottom:80px; }
+#profile .section__pic-container { flex-shrink:0; width:320px; height:320px; }
+.profile-pic { width:100%; height:100%; object-fit:cover; border-radius:38% 38% 42% 38%; }
+.section__text { text-align:left; }
+.section__text .title { text-align:left; font-size:clamp(2.4rem,4vw,3.6rem); letter-spacing:-.055em; line-height:1.12; margin:12px 0; }
+.section__text__p1 { color:var(--accent); font-weight:500; }
+.section__text .section__text__p1 { text-align:left; }
+.section__text__p2 { font-size:1.4rem; font-weight:400!important; }
+.section__text .btn-container,#socials-container { justify-content:flex-start; }
+.btn { display:inline-flex; align-items:center; justify-content:center; box-sizing:border-box; width:auto; min-width:130px; border-radius:10px; padding:13px 22px; font-size:.9rem; }
+.btn-color-1 { background:var(--accent); border-color:var(--accent); }
+.btn-color-2 { border-color:var(--line); background:white; }
+.btn-color-2:hover { background:var(--ink); }
+.title { font-size:2.5rem; letter-spacing:-.045em; margin:6px 0 36px; }
+.details-container { border-color:var(--line); border-radius:18px; padding:28px; box-shadow:0 8px 32px #172b3205; }
+.section-container { align-items:center; gap:40px; }
+#about .section__pic-container { width:300px; height:340px; flex-shrink:0; }
+.about-pic { width:100%; height:100%; object-fit:cover; border-radius:18px; }
+.text-container p { font-size:1rem; }
+.about-containers { gap:24px; }
+.experience-sub-title { font-size:1.3rem; color:var(--ink); }
+.arrow { display:none; }
+.projects-grid { align-items:stretch; gap:24px; }
+#projects .about-containers { height:100%; margin:0; }
+#projects .details-container { display:flex; flex-direction:column; text-align:left; }
+.project-img { border-radius:10px; }
+.project-title { margin:22px 0 12px; }
+.project-description { font-size:.92rem; }
+#projects .btn-container { margin-top:auto; padding-top:16px; flex-wrap:wrap; justify-content:flex-start; gap:8px; }
+.project-btn { min-width:0; padding:10px 15px; }
+#certificates { padding-top:40px; padding-bottom:40px; }
+.certificate-item { background:white; border-color:var(--line); border-radius:10px; font-size:.9rem; }
+#contact { height:auto; min-height:320px; }
+.contact-info-upper-container { border-color:var(--line); background:white; margin:0 auto; }
+footer { min-height:0; padding:30px 0; border-top:1px solid var(--line); }
+footer nav { height:auto; }
+.language-select { border-color:var(--line); }
+@media(max-width:1200px) { #profile { display:flex; min-height:520px; margin-bottom:0; gap:35px; } .section-container { display:flex; } .section__pic-container { margin:0; } section { margin:0 auto; } }
+@media(max-width:700px) { section { padding:48px 24px; } #profile { flex-direction:column; padding-top:30px; min-height:0; gap:25px; } #profile .section__pic-container { width:220px; height:220px; margin:0; } .section__text,.section__text .title,.section__text .section__text__p1 { text-align:center; } .section__text .btn-container,#socials-container { justify-content:center; } .section-container { flex-direction:column; } #about .section__pic-container { width:100%; max-width:330px; height:280px; } .projects-grid { grid-template-columns:1fr; } .title { font-size:2rem; margin-bottom:24px; } .text-container { text-align:left; } .about-containers { flex-direction:column; } .contact-info-upper-container { flex-direction:column; padding:16px; gap:12px; } #contact,footer { height:auto; } nav { height:88px; } .contact-info-container p { font-size:.9rem; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none!important; } }
+a:focus-visible,button:focus-visible,select:focus-visible { outline:3px solid var(--accent); outline-offset:5px; }
