@@ -12,7 +12,8 @@
     document.querySelector('nav').setAttribute('aria-label', {en:'Primary navigation',ja:'メインナビゲーション',mn:'Үндсэн навигаци'}[lang]);
     const name = lang === 'ja' ? 'ツェンドスレン サムダンデレグ' : 'Tse Samdandeleg';
     const titles = {en:['Software & IT','Experience & Activities'],ja:['ソフトウェア・IT','経験・活動'],mn:['Програм хангамж / IT','Туршлага / Үйл ажиллагаа']};
-    document.title = `${name} | ${titles[lang][location.pathname.endsWith('experience.html') ? 1 : 0]}`;
+    const isExperience = /\/experience(?:\.html)?\/?$/.test(location.pathname);
+    document.title = `${name} | ${titles[lang][isExperience ? 1 : 0]}`;
     const descriptions = {
       en: 'Tse Samdandeleg — web and mobile projects, practical IT support, and international experience.',
       ja: 'ツェンドスレン サムダンデレグ — Web・モバイル制作、ITサポート、国際的な活動経験。',
