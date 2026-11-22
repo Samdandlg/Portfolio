@@ -6,7 +6,7 @@
 - Light, refined appearance with teal as the single accent color.
 - English, Japanese, and Mongolian; remember the selected language across pages.
 - Responsive mobile preview inside Codex. Keep the current photo until a replacement is supplied.
-- Shared navigation, CV download, and contact options. Main actions prioritize work and contact.
+- Shared navigation and contact options. Do not offer a public CV download: résumés are tailored to each company. Main actions prioritize work and contact.
 
 ## Content rules
 - Confirmed addition: paid work at a small computer-parts and technical-support store, 2018 to mid-2019. Tasks: computer repair, component replacement, new PC assembly. Feature this on the IT page; store name and exact months are unspecified.
